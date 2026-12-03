@@ -4,7 +4,7 @@
         "categoria": "Empanadas",
         "titulo": "Empanada Árabe",
         "descripcion": "Carne, cebolla y tomate con especias, en masa fina y sabor casero.",
-        "precio": 9500,
+        "precio": 10000,
         "detallePrecio": "Precio por docena",
         "imagen": "assets/imagenes/empanadas-arabes.png"
     },
@@ -13,7 +13,7 @@
         "categoria": "Empanadas",
         "titulo": "Empanada Criolla",
         "descripcion": "Clásica argentina con carne, cebolla, pimiento y huevo duro.",
-        "precio": 9500,
+        "precio": 10000,
         "detallePrecio": "Precio por docena",
         "imagen": "assets/imagenes/empanadas-criollas.png"
     },
@@ -22,7 +22,7 @@
         "categoria": "Empanadas",
         "titulo": "Empanada de Jamón y Queso",
         "descripcion": "Jamón cocido y queso fundido, sabor suave y clásico.",
-        "precio": 9500,
+        "precio": 10000,
         "detallePrecio": "Precio por docena",
         "imagen": "assets/imagenes/empanadas-jamonyqueso.png"
     },
@@ -63,7 +63,7 @@
         "categoria": "Papas",
         "titulo": "Porción de Papas",
         "descripcion": "Papas fritas doradas y crujientes, recién hechas.",
-        "precio": 5500,
+        "precio": 5000,
         "imagen": "assets/imagenes/papas.png"
     },
     {
@@ -71,7 +71,7 @@
         "categoria": "Papas",
         "titulo": "Porción de Papas con Huevo",
         "descripcion": "Papas fritas mezcladas con huevo revuelto, una combinación clásica y deliciosa.",
-        "precio": 7500,
+        "precio": 7000,
         "imagen": "assets/imagenes/papas-huevo.png"
     },
     {
@@ -79,7 +79,7 @@
         "categoria": "Papas",
         "titulo": "Porción de Papas con Albondiguitas",
         "descripcion": "Papas fritas acompañadas de albondiguitas caseras, una combinación abundante y deliciosa.",
-        "precio": 7000,
+        "precio": 6500,
         "imagen": "assets/imagenes/papas-albondigas.png"
     },
     {
@@ -87,7 +87,7 @@
         "categoria": "Papas",
         "titulo": "Salchipapa",
         "descripcion": "Porción de papas fritas con salchichas, sabor clásico y casero.",
-        "precio": 6500,
+        "precio": 6000,
         "imagen": "assets/imagenes/salchipapa.png"
     },
     {
@@ -95,7 +95,7 @@
         "categoria": "Hamburguesas",
         "titulo": "Hamburguesa Clasica",
         "descripcion": "Simple con lechuga, tomate, huevo y porcion de papas.",
-        "precio": 7500,
+        "precio": 7000,
         "imagen": "assets/imagenes/hamburguesa-clasica.png"
     },
     {
@@ -103,7 +103,7 @@
         "categoria": "Hamburguesas",
         "titulo": "Hamburguesa Doble",
         "descripcion": "Doble con lechuga, tomate, huevo y porcion de papas.",
-        "precio": 8500,
+        "precio": 8000,
         "imagen": "assets/imagenes/hamburguesa-doble.png"
     },
     {
@@ -111,7 +111,7 @@
         "categoria": "Hamburguesas",
         "titulo": "Hamburguesa Triple",
         "descripcion": "Triple con lechuga, tomate, huevo y porcion de papas.",
-        "precio": 9500,
+        "precio": 9000,
         "imagen": "assets/imagenes/hamburguesa-triple.png"
     },
     {
