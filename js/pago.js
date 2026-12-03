@@ -47,9 +47,9 @@ document.getElementById("form-pago").addEventListener("submit", async function (
                 const docenas = Math.floor(cantidad / 12);
                 const resto = cantidad % 12;
 
-                subtotal = docenas * 9500;
+                subtotal = docenas * 10000;
                 if (resto === 6) {
-                    subtotal += 5000;
+                    subtotal += 6000;
                 }
 
             } else {

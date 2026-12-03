@@ -64,11 +64,11 @@ function mostrarCarrito() {
             const resto = cantidad % 12;
 
             // docenas completas (12 = 9500)
-            subtotal = docenas * 9500;
+            subtotal = docenas * 10000;
 
             // media docena (6 = 5000)
             if (resto === 6) {
-                subtotal += 5000;
+                subtotal += 6000;
             }
         
         } else {
